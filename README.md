@@ -1,0 +1,2 @@
+# .github
+segmnt organization profile
