@@ -15,9 +15,9 @@ segmnt is video infrastructure. Upload through one API and we encode, store, sec
 ### What you can use today
 
 - One API for upload, encoding, storage, security and streaming.
-- Automatic HLS encoding at 360p, 720p and 1080p renditions; your plan sets the top quality.
+- Automatic HLS encoding up to 4K depending on your plan.
 - Signed, domain-locked playback — a copied link does not play off your verified domain.
-- iframe and JavaScript embeds, with a player that reads right to left in Arabic.
+- iframe and JavaScript embeds.
 - Signed webhooks: `video.ready`, `video.failed`, `video.held` and `video.removed`.
 - Thumbnails and review frames created automatically.
 - Browser upload tokens: short-lived (1 hour), one upload, maximum size set when minted.
