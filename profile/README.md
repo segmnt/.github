@@ -1,4 +1,4 @@
-<p align="center"><img src="profile/logo.png" alt="segmnt" width="96" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/segmnt/.github/main/profile/logo.png" alt="segmnt" width="96" /></p>
 
 <h1 align="center">segmnt</h1>
 
